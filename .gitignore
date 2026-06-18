@@ -1,0 +1,51 @@
+# Octra / Nix
+.octra/
+result/
+
+# Dependencies
+node_modules/
+vendor/
+.cache/
+
+# Lock files — регенерятся при сборке
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+go.sum
+go.work.sum
+Cargo.lock
+Gemfile.lock
+poetry.lock
+composer.lock
+
+# Build output
+dist/
+build/
+out/
+target/
+bin/
+obj/
+.next/
+.nuxt/
+.output/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor temp files
+*.swp
+*.swo
+*.swn
+*.bak
+*.orig
+
+# Logs
+*.log
+
+# Environment (may contain secrets)
+.env
+.env.local
+.env.production
